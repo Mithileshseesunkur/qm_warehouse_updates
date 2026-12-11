@@ -1,2 +1,3 @@
-# qm_warehouse_updates
-qm_warehouse_updates
+# QuickMOVE Lager – App-Updates
+
+Nur Download-Dateien für die Scanner (`quickmove.apk`, `version.json`). Der Quellcode liegt im privaten Repo.
